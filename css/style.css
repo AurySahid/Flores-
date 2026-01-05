@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Poetsen+One&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poetsen One', sans-serif;
+  background: #ffe4ec;
+}
+
+.topbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(255,182,193,0.95);
+  border-bottom: 2px solid #c2185b;
+  z-index: 1000;
+}
+
+.nav {
+  max-width: 1200px;
+  margin: auto;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: #880e4f;
+  padding: 6px 12px;
+  border-radius: 12px;
+}
+
+.nav a:hover, .active {
+  background: #c2185b;
+  color: white;
+}
+
+.hero {
+  height: 100vh;
+  background: url("../imagen22/imagen5.jpeg") center/cover;
+  color: white;
+  text-align: center;
+  padding-top: 200px;
+}
+
+.hero h1 {
+  font-size: 60px;
+}
+
+.hero p {
+  font-size: 22px;
+  margin: 20px 0;
+}
+
+.page {
+  padding: 140px 20px;
+  text-align: center;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px,1fr));
+  gap: 15px;
+  margin: 40px 0;
+}
+
+.gallery img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+.carta p {
+  max-width: 700px;
+  margin: 20px auto;
+  font-size: 18px;
+}
+
+.btn {
+  display: inline-block;
+  background: #c2185b;
+  color: white;
+  padding: 12px 30px;
+  border-radius: 25px;
+  text-decoration: none;
+  margin-top: 30px;
+}
+
+.back-btn {
+  position: fixed;
+  bottom: 30px;
+  left: 30px;
+}
+
+/* --- ESTILOS ADICIONALES PARA LA CARTA --- */
+.carta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.carta h2 {
+  margin-bottom: 30px;
+  font-size: 28px;
+  color: #880e4f;
+}
+
+.carta p {
+  max-width: 700px;
+  margin: 15px auto;
+  font-size: 18px;
+  line-height: 1.8;
+  background: #fff0f5; /* Fondo ligero */
+  padding: 25px 30px;
+  border-radius: 15px;
+  border: 2px solid #f8c1d7;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  text-align: left; /* Alinea el texto como carta */
+}
